@@ -1,17 +1,17 @@
 {
-  "name": "yourname/api-docs-generator",
-  "description": "Laravel package to generate api-docs.json and expose OpenAPI + Swagger UI",
+  "name": "yourname/laraswagger",
+  "description": "Automatic OpenAPI 3 & Swagger UI generator for Laravel",
   "type": "library",
   "license": "MIT",
   "autoload": {
     "psr-4": {
-      "ApiDocsGenerator\\": "src/"
+      "LaraSwagger\\": "src/"
     }
   },
   "extra": {
     "laravel": {
       "providers": [
-        "ApiDocsGenerator\\ApiDocsGeneratorServiceProvider"
+        "LaraSwagger\\LaraSwaggerServiceProvider"
       ]
     }
   },

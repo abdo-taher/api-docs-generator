@@ -1,6 +1,6 @@
 <?php
 
-namespace YourName\ApiDocsGenerator\Http\Controllers;
+namespace LaraSwagger\Http\Controllers;
 
 use Illuminate\Support\Facades\Http;
 
@@ -156,7 +156,7 @@ class DocsController extends \Illuminate\Routing\Controller
 
     public function swagger()
     {
-        return view('api-docs-generator::swagger');
+        return view('Laraswagger::swagger');
     }
 }
 
