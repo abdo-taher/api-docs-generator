@@ -5,13 +5,13 @@
   "license": "MIT",
   "autoload": {
     "psr-4": {
-      "AbdoTaher\ApiDocsGenerator\\": "src/"
+      "ApiDocsGenerator\\": "src/"
     }
   },
   "extra": {
     "laravel": {
       "providers": [
-        "AbdoTaher\ApiDocsGenerator\\ApiDocsGeneratorServiceProvider"
+        "ApiDocsGenerator\\ApiDocsGeneratorServiceProvider"
       ]
     }
   },
